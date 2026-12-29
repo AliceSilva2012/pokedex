@@ -166,14 +166,6 @@ curl http://localhost:2800/api/pokemon/25
 - **API Externa:** PokéAPI (`pokeapi.co`).
 - **Git & GitHub:** Versionamento de código e organização do repositório.
 
-| Categoria | Tecnologias |
-|---|---|
-| **Back-end** | Node.js, Express.js, CORS |
-| **Front-end** | HTML5, CSS3, JavaScript (ES6+) |
-| **API Externa** | PokéAPI |
-| **Persistência / Cache** | `Map` (memória no servidor), `localStorage` |
-| **Versionamento** | Git, GitHub |
-
 ---
 
 ## 🤝 Desenvolvimento & Mentoria com IA
