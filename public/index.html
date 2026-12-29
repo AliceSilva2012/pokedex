@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <title>Pokédex</title>
+</head>
+<body>
+    <header class="topo">
+        <button type="button" class="btn-topo" id="btnAbrirTime">
+            ⭐ Meu Time (<span id="contadorTime">0</span>/6)
+        </button>
+    </header>
+
+    <div>
+      <main>
+        <img src="#" alt="pokemon" class="pokemon_imagem" title="Clique para ouvir o grito (tecla L alterna latest/legacy)">
+        <h1 class="pokemon_dados">
+              <span class="pokemon_numero"></span>—
+              <span class="pokemon_nome"></span>
+        </h1>
+        <form class="form">
+              <input type="search" class="input_pesquisa" placeholder="Nome ou número do pokémon..." required>
+        </form>
+        <div class="buttons">
+              <button type="button" class="button btn-prev">Anterior &lt;=</button>
+              <button type="button" class="button btn-detalhes" id="btnDetalhes">Detalhes</button>
+              <button type="button" class="button btn-next">Próximo =&gt;</button>
+        </div>
+
+        <img src="https://pokedex-kappa-sooty.vercel.app/images/pokedex.png" alt="pokédex png" class="pokedex">
+      </main>
+    </div>
+
+    <div class="modal-overlay" id="modalDetalhes">
+        <div class="modal-card">
+            <button type="button" class="modal-fechar" id="btnFecharDetalhes">✕</button>
+            <div class="modal-cabecalho">
+                <img id="modalImagem" src="#" alt="Pokémon">
+                <div>
+                    <p id="modalNumero" class="modal-numero"></p>
+                    <h2 id="modalNome" class="modal-nome"></h2>
+                    <div id="modalTipos" class="tipos-lista"></div>
+                </div>
+            </div>
+            <div class="modal-acoes">
+                <button type="button" class="btn-modal" id="btnOuvirGrito">🔊 Ouvir Grito</button>
+                <button type="button" class="btn-modal btn-time" id="btnToggleTime">⭐ Adicionar ao Time</button>
+            </div>
+            <div class="modal-info">
+                <p><strong>Altura:</strong> <span id="modalAltura"></span></p>
+                <p><strong>Peso:</strong> <span id="modalPeso"></span></p>
+                <p><strong>Habilidades:</strong> <span id="modalHabilidades"></span></p>
+            </div>
+            <h3>Status Base</h3>
+            <div id="modalStats" class="stats-lista"></div>
+        </div>
+    </div>
+
+    <div class="modal-overlay" id="modalTime">
+        <div class="modal-card">
+            <button type="button" class="modal-fechar" id="btnFecharTime">✕</button>
+            <h2 class="modal-nome">⭐ Meu Time Pokémon</h2>
+            <p class="subtitulo-time">Salvo localmente no navegador (máximo de 6).</p>
+            <div id="listaTime" class="grid-time"></div>
+        </div>
+    </div>
+
+    <script src="scripts.js"></script>
+</body>
+</html>

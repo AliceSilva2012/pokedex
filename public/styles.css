@@ -1,0 +1,313 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #121212;
+    color: white;
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+
+.topo {
+    padding: 16px 16px 0;
+}
+
+.btn-topo {
+    padding: 8px 16px;
+    border-radius: 999px;
+    border: 2px solid #333;
+    background-color: #1f1f1f;
+    color: #fff;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.btn-topo:hover {
+    border-color: #facc15;
+    color: #facc15;
+}
+
+main {
+    position: relative;
+    display: inline-block;
+    margin-top: 1%;
+    padding: 15px;
+}
+
+.pokedex {
+    width: 100%;
+    max-width: 425px;
+}
+
+.pokemon_imagem {
+    position: absolute;
+    bottom: 51%;
+    left: 50%;
+    transform: translate(-63%, 5%);
+    height: 115px;
+    cursor: pointer;
+}
+
+.pokemon_dados {
+    position: absolute;
+    font-weight: 600;
+    color: #a9a9a9;
+    top: 53.95%;
+    right: 27%;
+    font-size: clamp(18px, 4vw, 24px);
+}
+
+.pokemon_nome {
+    color: #3a444d;
+    text-transform: capitalize;
+}
+
+.form {
+    position: absolute;
+    width: 100%;
+    top: 65%;
+    left: -3%;
+}
+
+.input_pesquisa {
+    width: 55%;
+    padding: 2.5%;
+    outline: none;
+    border: 2px solid #333;
+    border-radius: 5px;
+    color: #3a444d;
+    font-size: clamp(10px, 3vw, 1rem);
+}
+
+.buttons {
+    position: absolute;
+    bottom: 10%;
+    left: 50%;
+    width: 68%;
+    transform: translate(-55%, 0);
+    display: flex;
+    gap: 10px;
+}
+
+.button {
+    width: 100%;
+    padding: 3.5% 2%;
+    border: 2px solid #000;
+    border-radius: 5px;
+    font-size: clamp(10px, 2.8vw, 0.85rem);
+    font-weight: 600;
+    color: white;
+    background-color: #444;
+    box-shadow: -2px 3px 0 #222, -4px 6px 0 #000;
+    cursor: pointer;
+}
+
+.btn-detalhes {
+    background-color: #1d4ed8;
+}
+
+.button:active {
+    box-shadow: -4px 4px 0 #222;
+    transform: translateY(2px);
+}
+
+.modal-overlay {
+    position: fixed;
+    inset: 0;
+    background-color: rgba(0, 0, 0, 0.78);
+    display: none;
+    align-items: center;
+    justify-content: center;
+    padding: 16px;
+    z-index: 1000;
+}
+
+.modal-overlay.aberto {
+    display: flex;
+}
+
+.modal-card {
+    background-color: #1e1e1e;
+    border: 2px solid #333;
+    border-radius: 18px;
+    width: 100%;
+    max-width: 480px;
+    padding: 22px;
+    text-align: left;
+    position: relative;
+    max-height: 90vh;
+    overflow-y: auto;
+}
+
+.modal-fechar {
+    position: absolute;
+    top: 14px;
+    right: 14px;
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    border: none;
+    background-color: #333;
+    color: #fff;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.modal-cabecalho {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 16px;
+}
+
+.modal-cabecalho img {
+    width: 100px;
+    height: 100px;
+    object-fit: contain;
+    background-color: #141414;
+    border-radius: 12px;
+    padding: 6px;
+}
+
+.modal-numero {
+    color: #9ca3af;
+    font-weight: 700;
+}
+
+.modal-nome {
+    text-transform: capitalize;
+    font-size: 24px;
+    margin: 2px 0 8px;
+}
+
+.tipos-lista {
+    display: flex;
+    gap: 6px;
+    flex-wrap: wrap;
+}
+
+.tipo-badge {
+    padding: 3px 10px;
+    border-radius: 999px;
+    font-size: 12px;
+    font-weight: 700;
+    text-transform: uppercase;
+    color: #fff;
+    background-color: #4b5563;
+}
+
+.modal-acoes {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 16px;
+}
+
+.btn-modal {
+    flex: 1;
+    padding: 9px 12px;
+    border-radius: 8px;
+    border: 1px solid #444;
+    background-color: #2c2c2c;
+    color: #fff;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.btn-modal:hover {
+    background-color: #3a3a3a;
+}
+
+.btn-time.ativo {
+    background-color: #ca8a04;
+    border-color: #facc15;
+    color: #111;
+}
+
+.modal-info {
+    display: grid;
+    gap: 6px;
+    margin-bottom: 16px;
+    font-size: 14px;
+    color: #d1d5db;
+    text-transform: capitalize;
+}
+
+.stats-lista {
+    display: grid;
+    gap: 8px;
+    margin-top: 8px;
+}
+
+.stat-linha {
+    display: grid;
+    grid-template-columns: 95px 36px 1fr;
+    align-items: center;
+    gap: 8px;
+    font-size: 13px;
+}
+
+.stat-nome {
+    text-transform: uppercase;
+    color: #9ca3af;
+    font-weight: 700;
+}
+
+.stat-barra-fundo {
+    height: 10px;
+    background-color: #333;
+    border-radius: 999px;
+    overflow: hidden;
+}
+
+.stat-barra-preenchimento {
+    height: 100%;
+    background-color: #22c55e;
+    border-radius: 999px;
+}
+
+.subtitulo-time {
+    color: #9ca3af;
+    font-size: 13px;
+    margin-bottom: 14px;
+}
+
+.grid-time {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+}
+
+.time-item {
+    background-color: #141414;
+    border: 1px solid #333;
+    border-radius: 12px;
+    padding: 10px 6px;
+    text-align: center;
+}
+
+.time-item img {
+    width: 64px;
+    height: 64px;
+    object-fit: contain;
+    cursor: pointer;
+}
+
+.time-item p {
+    font-size: 12px;
+    text-transform: capitalize;
+    margin: 4px 0 6px;
+}
+
+.btn-remover-time {
+    padding: 3px 8px;
+    border: none;
+    border-radius: 6px;
+    background-color: #991b1b;
+    color: #fff;
+    font-size: 11px;
+    cursor: pointer;
+}
