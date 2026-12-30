@@ -25,6 +25,15 @@ Além da busca por nome ou número e dos botões de navegação (`Anterior` / `P
 
 ---
 
+## 🌎 Teste meu projeto no seu navegador!
+
+- **🔗 Pokédex Web:** [VEJA ESTE PROJETO NO SEU NAVEGADOR!](https://pokedex-one-coral-58.vercel.app)
+
+> [!TIP]
+> Quer rodar na sua máquina? Veja o passo a passo na seção [Como Executar o Projeto Localmente](#-como-executar-o-projeto-localmente) abaixo.
+
+---
+
 ## ⚙️ Funcionalidades
 
 - **Proxy da PokéAPI com Cache em Memória:** Rota dedicada no Express (`GET /api/pokemon/:nomeOuId`) que busca e formata os dados da **PokéAPI**, armazenando cada Pokémon em cache (`Map`) tanto pelo `id` quanto pelo `name`.
@@ -86,12 +95,6 @@ Ao clicar em **Detalhes**, o modal exibe a arte oficial do Pokémon, número for
 Pelo botão no topo da tela, o usuário acompanha seu time de até **6 Pokémon** salvo localmente no navegador, podendo adicionar/remover pelo modal de detalhes ou clicar em qualquer membro do time para carregá-lo direto na Pokédex.
 
 <img width="1439" height="430" alt="image" src="https://github.com/user-attachments/assets/f3524036-87d0-4059-99ea-a8f2c99da3a7" />
-
----
-
-## 🌎 Teste meu projeto no seu navegador!
-
-- **🔗 Pokédex Web:** [VEJA ESTE PROJETO NO SEU NAVEGADOR!](https://pokedex-one-coral-58.vercel.app)
 
 ---
 
